@@ -1,5 +1,3 @@
-# Log HTTP calls
-
 How to log all http calls with ASP.NET MVC
 
 ```c#
