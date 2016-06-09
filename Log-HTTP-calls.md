@@ -30,4 +30,4 @@ protected void Application_Start()
 }
 ```
 
-For request URL, use for example `${aspnet-request:serverVariable=HTTP_URL}`, See [wiki](https://github.com/NLog/NLog/wiki/Layout-Renderers#nlogweb-package-)
+To log the URL, use for example `${aspnet-request:serverVariable=HTTP_URL}`, See [wiki](https://github.com/NLog/NLog/wiki/Layout-Renderers#nlogweb-package-)
