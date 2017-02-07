@@ -1,7 +1,7 @@
 Welcome to the NLog.Web wiki!
 
 
-- [Getting Started with ASP.NET Core (project json)](Getting-started-with-ASP.NET-Core-with-project.json)
+- [Getting Started with ASP.NET Core (project json)](Getting-started-with-ASP.NET-Core-(project.json))
 
 Check the [wiki of NLog](https://github.com/NLog/NLog/wiki)
 
