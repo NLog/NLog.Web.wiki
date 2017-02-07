@@ -13,6 +13,20 @@ In Visual Studio 2015 Update 3.
 }
 ```
 
+and include NLog.config to be published
+
+```json
+    "publishOptions": {
+         "include": [
+             "wwwroot",
+             "Views",
+             "appsettings.json",
+             "web.config",
+             "nlog.config"
+         ]
+     },
+    ```
+
 ### 2. Create a nlog.config file. 
 More details of the log file are [here](https://github.com/NLog/NLog/wiki/Configuration-file).
 
