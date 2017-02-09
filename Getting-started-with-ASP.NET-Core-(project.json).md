@@ -77,6 +77,11 @@ Please note the `<add assembly="NLog.Web.AspNetCore"/>`
 Add to your startup.cs
 
 ```c#
+public Startup(IHostingEnvironment env)
+{
+    env.ConfigureNLog("nlog.config");
+}
+
 public void ConfigureServices(IServiceCollection Services)
 {
     //call this in case you need aspnet-user-authtype/aspnet-user-identity
@@ -111,7 +116,7 @@ Inject the ILogger in your controller:
 
         public IActionResult Index()
         {
-            _logger.Info("Index page says hello");
+            _logger.LogInformation("Index page says hello", new object[0]);
             return View();
         }
 
