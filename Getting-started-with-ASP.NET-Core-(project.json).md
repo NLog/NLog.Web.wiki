@@ -77,6 +77,8 @@ Please note the `<add assembly="NLog.Web.AspNetCore"/>`
 Add to your startup.cs
 
 ```c#
+using NLog.Web;
+
 public Startup(IHostingEnvironment env)
 {
     env.ConfigureNLog("nlog.config");
