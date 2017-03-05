@@ -112,7 +112,7 @@ Inject the ILogger in your controller:
     {
         private readonly ILogger<HomeController> _logger;
 
-        public ValuesController(ILogger<HomeController> logger)
+        public HomeController(ILogger<HomeController> logger)
         {
             _logger = logger;
         }
