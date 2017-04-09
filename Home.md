@@ -2,6 +2,7 @@ Welcome to the NLog.Web wiki!
 
 
 - [Getting Started with ASP.NET Core (project json)](Getting-started-with-ASP.NET-Core-(project.json))
+- [Multiple blogs to get started with ASP.NET Core and NLog](https://github.com/damienbod/AspNetCoreNlog)
 
 Check the [wiki of NLog](https://github.com/NLog/NLog/wiki)
 
