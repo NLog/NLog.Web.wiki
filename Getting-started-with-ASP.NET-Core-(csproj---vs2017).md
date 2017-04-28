@@ -11,7 +11,7 @@ Install the latest:
 
 - [NLog.Web.AspNetCore](https://www.nuget.org/packages/NLog.Web.AspNetCore)
 
-Update NLog if possible
+NB: Update the NLog package if possible
 
 - NLog 5.x for .NET Core (Note NLog 5 is still a pre-release)
 - NLog 4.x or 5.x for ASP.NET Core on the .NET full framework
