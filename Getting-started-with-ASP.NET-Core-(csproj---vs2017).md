@@ -64,7 +64,14 @@ More details of the config file are [here](https://github.com/NLog/NLog/wiki/Con
 
 If you like to include other targets or layout renderers, check the  [Platform support](platform-support) table, as there is a limited set implemented. Check the column `NetStandard  1.3`. To read more about  NetStandard, see [the docs from Microsoft](https://docs.microsoft.com/en-us/dotnet/articles/standard/library)
 
-### 3. Update startup.cs
+### 3. Enable copy to bin folder
+
+Enable copy to bin folder for nlog.config
+
+![image](https://cloud.githubusercontent.com/assets/5808377/25545456/394d6bda-2c5f-11e7-98d8-ccb214f795a2.png)
+
+
+### 4. Update startup.cs
 Add to your startup.cs
 
 ```c#
@@ -96,7 +103,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerF
 
 ```
 
-### 4. Write logs
+### 5. Write logs
 
 Inject the ILogger in your controller:
 
@@ -118,7 +125,7 @@ Inject the ILogger in your controller:
 
 ```
 
-### 5. Example Output
+### 6. Example Output
 
 When starting the ASP.NET Core website, we get two files:
 
