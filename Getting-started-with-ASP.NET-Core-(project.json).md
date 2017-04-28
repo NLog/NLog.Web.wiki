@@ -1,4 +1,4 @@
-How to use for ASP.NET Core with project.json (VS2015)
+How to use for ASP.NET Core with project.json (VS2015 only)
 
 ### 0. Create a new ASP.NET Core project
 
