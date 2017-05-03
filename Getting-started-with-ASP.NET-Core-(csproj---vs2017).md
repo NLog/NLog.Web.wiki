@@ -2,9 +2,9 @@ How to use for ASP.NET Core with csproj (VS2017 only)
 
 ### 0. Create a new ASP.NET Core project
 
-In Visual Studio 2015 Update 3.
+In Visual Studio 2017.
 
-### 1. Add dependency in project.json
+### 1. Add dependency in csproj manually or using NuGet
 
 
 Install the latest:
