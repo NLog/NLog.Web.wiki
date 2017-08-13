@@ -5,6 +5,8 @@ Welcome to the NLog.Web wiki!
 - [Getting started with ASP.NET Core (csproj - vs2017)](https://github.com/NLog/NLog.Web/wiki/Getting-started-with-ASP.NET-Core-(csproj---vs2017))
 - [Multiple blogs to get started with ASP.NET Core and NLog](https://github.com/damienbod/AspNetCoreNlog)
 
-Check the [wiki of NLog](https://github.com/NLog/NLog/wiki)
+For docs of the layout renderers in this package, see heading "NLog.Web" on the NLog wiki: https://github.com/NLog/NLog/wiki/Layout-Renderers#nlogweb-package-
+
+For general usage of NLog:  [NLog wiki](https://github.com/NLog/NLog/wiki)
 
 For .NET Core users, check the [Platform support table](https://github.com/NLog/NLog/wiki/platform-support), as there is a limited set implemented. Check the column NetStandard 1.3. To read more about NetStandard, see [the docs from Microsoft](https://docs.microsoft.com/en-us/dotnet/articles/standard/library)
