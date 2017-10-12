@@ -18,14 +18,14 @@ In Visual Studio 2017.
 Install the latest:
 
 
-- [NLog.Web.AspNetCore](https://www.nuget.org/packages/NLog.Web.AspNetCore)
+- NLog.Web.AspNetCore
+- Update the NLog package if possible
 
-NB: Update the NLog package if possible
-
-- NLog 4.5.x for .NET Core 2
-- NLog 4.x ASP.NET Core on the .NET full framework
+  - NLog 4.5.x for .NET Core 2
+  - NLog 4.x ASP.NET Core on the .NET full framework
 
 
+in csproj:
 
 ```xml
 <PackageReference Include="NLog.Web.AspNetCore" Version="4.5.0" />
