@@ -98,29 +98,29 @@ add `using NLog.Web;`
 
 
 ```c#
-        public static void Main(string[] args)
-        {
-            // NLog: setup the logger first to catch all errors
-            var logger = NLogBuilder.ConfigureNLog("NLog.config").GetCurrentClassLogger();
-            try
-            {
-                logger.Debug("init main");
-                BuildWebHost(args).Run();
-            }
-            catch (Exception e)
-            {
-                //NLog: catch setup errors
-                logger.Error(e, "Stopped program because of exception");
-                throw;
-            }
-        }
+public static void Main(string[] args)
+{
+    // NLog: setup the logger first to catch all errors
+    var logger = NLogBuilder.ConfigureNLog("NLog.config").GetCurrentClassLogger();
+    try
+    {
+        logger.Debug("init main");
+        BuildWebHost(args).Run();
+    }
+    catch (Exception e)
+    {
+        //NLog: catch setup errors
+        logger.Error(e, "Stopped program because of exception");
+        throw;
+    }
+}
 
-        public static IWebHost BuildWebHost(string[] args) =>
-            WebHost.CreateDefaultBuilder(args)
-                .UseStartup<Startup>()
-                .UseNLog() // NLog: setup NLog for Dependency injection
-                .Build();
-    
+public static IWebHost BuildWebHost(string[] args) =>
+    WebHost.CreateDefaultBuilder(args)
+        .UseStartup<Startup>()
+        .UseNLog() // NLog: setup NLog for Dependency injection
+        .Build();
+
 
 ```
 
@@ -130,19 +130,19 @@ Inject the ILogger in your controller:
 
 ```c#
     public class HomeController : Controller
+{
+    private readonly ILogger<HomeController> _logger;
+
+    public HomeController(ILogger<HomeController> logger)
     {
-        private readonly ILogger<HomeController> _logger;
+        _logger = logger;
+    }
 
-        public HomeController(ILogger<HomeController> logger)
-        {
-            _logger = logger;
-        }
-
-        public IActionResult Index()
-        {
-            _logger.LogInformation("Index page says hello");
-            return View();
-        }
+    public IActionResult Index()
+    {
+        _logger.LogInformation("Index page says hello");
+        return View();
+    }
 
 ```
 
