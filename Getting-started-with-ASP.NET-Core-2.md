@@ -24,9 +24,9 @@ NB: Update the NLog package if possible
 
 
 
-```
-   <PackageReference Include="NLog.Web.AspNetCore" Version="4.5.0" />
-   <PackageReference Include="NLog" Version="4.5.0-beta05" />
+```xml
+<PackageReference Include="NLog.Web.AspNetCore" Version="4.5.0" />
+<PackageReference Include="NLog" Version="4.5.0-beta05" />
 ```
 
 
