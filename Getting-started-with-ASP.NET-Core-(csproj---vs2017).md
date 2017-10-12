@@ -1,3 +1,10 @@
+----
+
+⚠️ ASP.NET Core 2 -> go to [new tutorial](https://github.com/NLog/NLog.Web/wiki/Getting-started-with-ASP.NET-Core-2)
+
+---
+
+
 How to use for ASP.NET Core with csproj (VS2017 only)
 
 ### 0. Create a new ASP.NET Core project
