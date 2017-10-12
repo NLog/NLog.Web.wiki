@@ -6,6 +6,10 @@
 
 ---
 
+See also [example in GitHub](https://github.com/NLog/NLog.Web/tree/master/examples/ASP.NET%20Core%202/Visual%20Studio%202017/ASP.NET%20Core%202%20-%20VS2017)
+
+--- 
+
 How to use for ASP.NET Core with csproj (VS2017 only)
 
 ### 0. Create a new ASP.NET Core project
