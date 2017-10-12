@@ -1,4 +1,9 @@
 ---
+ ℹ️  NLog.Web.AspNetCore 4.5+ needed (beta)
+
+---
+
+---
  ℹ️  Missing the trace en debug logs in .NET Core 2? Set `ILoggingBuilder.SetMinimumLevel()`
 
 ---
