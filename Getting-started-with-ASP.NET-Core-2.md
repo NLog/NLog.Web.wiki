@@ -120,7 +120,7 @@ add `using NLog.Web;`
                 .UseStartup<Startup>()
                 .UseNLog() // NLog: setup NLog for Dependency injection
                 .Build();
-    }
+    
 
 ```
 
