@@ -86,7 +86,8 @@ If you like to include other targets or layout renderers, check the  [Platform s
 
 Enable copy to bin folder for nlog.config
 
-![image](https://cloud.githubusercontent.com/assets/5808377/25545456/394d6bda-2c5f-11e7-98d8-ccb214f795a2.png)
+![image](https://user-images.githubusercontent.com/5808377/31509268-36c82ca6-af81-11e7-8194-bd9bb1cbb570.png)
+
 
 
 ### 4. Update program.cs
