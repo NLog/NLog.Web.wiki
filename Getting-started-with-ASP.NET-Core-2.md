@@ -88,7 +88,12 @@ Enable copy to bin folder for nlog.config
 
 ![image](https://user-images.githubusercontent.com/5808377/31509268-36c82ca6-af81-11e7-8194-bd9bb1cbb570.png)
 
-
+or edit `.csproj` file manually and add:
+```xml
+  <ItemGroup>
+    <Content Update="nlog.config" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+```
 
 ### 4. Update program.cs
 Update the program.cs
