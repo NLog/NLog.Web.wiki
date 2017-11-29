@@ -134,6 +134,7 @@ public static IWebHost BuildWebHost(string[] args) =>
 Inject the ILogger in your controller:
 
 ```c#
+    using Microsoft.Extensions.Logging;
     public class HomeController : Controller
 {
     private readonly ILogger<HomeController> _logger;
