@@ -15,4 +15,4 @@ For docs of the layout renderers in this package, see [heading "NLog.Web" on the
 
 For general usage of NLog:  [NLog wiki](https://github.com/NLog/NLog/wiki)
 
-For .NET Core users, check the [Platform support table](https://github.com/NLog/NLog/wiki/platform-support), as there is a limited set implemented. Check the column NetStandard 1.3. To read more about NetStandard, see [the docs from Microsoft](https://docs.microsoft.com/en-us/dotnet/articles/standard/library)
+For .NET Core users, check the [Platform support table](https://github.com/NLog/NLog/wiki/platform-support), as there is a limited set implemented (See column **NetStandard**). To read more about NetStandard, see [the docs from Microsoft](https://docs.microsoft.com/en-us/dotnet/articles/standard/library)
