@@ -1,7 +1,7 @@
 Welcome to the NLog.Web wiki!
 
 ---
- ℹ️  Missing the trace en debug logs in .NET Core 2? Set `ILoggingBuilder.SetMinimumLevel()`
+ ℹ️  Missing the trace and debug logs in .NET Core 2? Set `ILoggingBuilder.SetMinimumLevel()`
 
 ---
 
