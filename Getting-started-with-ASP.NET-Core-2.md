@@ -22,7 +22,7 @@ In Visual Studio 2017.
 Install the latest:
 
 
-- NLog.Web.AspNetCore
+- NLog.Web.AspNetCore 4.5+
 - Update the NLog package if possible
 
   - NLog 4.5.x for .NET Core 2
