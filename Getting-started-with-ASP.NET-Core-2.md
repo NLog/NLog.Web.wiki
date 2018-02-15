@@ -1,5 +1,5 @@
 ---
- ⚠️   Needs NLog.Web.AspNetCore 4.5+ needed (beta)
+ ⚠️   Needs NLog.Web.AspNetCore 4.5+ needed (RC2)
 
 ---
  ℹ️  Missing the trace and/or debug logs? Set `ILoggingBuilder.SetMinimumLevel()`
@@ -110,7 +110,7 @@ public static void Main(string[] args)
     try
     {
         logger.Debug("init main");
-        BuildWebHost(args).Run();
+        CreateWebHostBuilder(args).Build().Run();
     }
     catch (Exception e)
     {
@@ -283,4 +283,3 @@ When starting the ASP.NET Core website, we get two files:
 2017-10-10 23:42:21.6943|7|DEBUG|Microsoft.AspNetCore.Server.Kestrel.Transport.Libuv|Connection id "0HL8G4U42CK64" sending FIN. 
 2017-10-10 23:42:21.6943|2|DEBUG|Microsoft.AspNetCore.Server.Kestrel|Connection id "0HL8G4U42CK64" stopped. 
 ```
-
