@@ -51,8 +51,6 @@ We use this example:
      <target xsi:type="File" name="ownFile-web" fileName="c:\temp\nlog-own-${shortdate}.log"
              layout="${longdate}|${event-properties:item=EventId_Id}|${logger}|${uppercase:${level}}|  ${message} ${exception}|url: ${aspnet-request-url}|action: ${aspnet-mvc-action}" />
 
-     <!-- write to the void aka just remove -->
-    <target xsi:type="Null" name="blackhole" />
   </targets>
 
   <!-- rules to map from logger name to target -->
@@ -60,8 +58,8 @@ We use this example:
     <!--All logs, including from Microsoft-->
     <logger name="*" minlevel="Trace" writeTo="allfile" />
 
-    <!--Skip Microsoft logs and so log only own logs-->
-    <logger name="Microsoft.*" minlevel="Trace" writeTo="blackhole" final="true" />
+    <!--Skip non-critical Microsoft logs and so log only own logs-->
+    <logger name="Microsoft.*" maxLevel="Info" final="true" /> <!-- BlackHole without writeTo -->
     <logger name="*" minlevel="Trace" writeTo="ownFile-web" />
   </rules>
 </nlog>
