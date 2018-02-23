@@ -141,7 +141,7 @@ The Logging configuration specified in `appsettings.json` overrides any call to 
     "Logging": {
         "LogLevel": {
             "Default": "Trace",
-            "Microsoft": "Info"
+            "Microsoft": "Information"
         }
     }
 }
