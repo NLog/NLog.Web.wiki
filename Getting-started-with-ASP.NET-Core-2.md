@@ -133,7 +133,23 @@ public static IWebHost BuildWebHost(string[] args) =>
         .Build();
 ```
 
-### 5. Write logs
+### 5. Configure appsettings.json
+The Logging configuration specified in `appsettings.json` overrides any call to `SetMinimumLevel`. So either remove `"Default":` or adjust it correctly to your needs.
+
+```json
+{
+    "Logging": {
+        "LogLevel": {
+            "Default": "Trace",
+            "Microsoft": "Info"
+        }
+    }
+}
+```
+
+Remember to also update any environment specific configuration to avoid any surprises. Ex `appsettings.Development.json` 
+
+### 6. Write logs
 
 Inject the ILogger in your controller:
 
@@ -157,7 +173,7 @@ public class HomeController : Controller
 
 ```
 
-### 6. Example Output
+### 7. Example Output
 
 When starting the ASP.NET Core website, we get two files:
 
