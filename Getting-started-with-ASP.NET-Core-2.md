@@ -97,22 +97,20 @@ Update the program.cs
 
 add `using NLog.Web;`
 
-
-
 ```c#
 public static void Main(string[] args)
 {
     // NLog: setup the logger first to catch all errors
-    var logger = NLogBuilder.ConfigureNLog("nlog.config").GetCurrentClassLogger();
+    var logger = LogManager.LoadConfiguration("NLog.config").GetCurrentClassLogger();
     try
     {
         logger.Debug("init main");
         BuildWebHost(args).Run(); 
     }
-    catch (Exception e)
+    catch (Exception ex)
     {
         //NLog: catch setup errors
-        logger.Error(e, "Stopped program because of exception");
+        logger.Error(ex, "Stopped program because of exception");
         throw;
     }
 }
@@ -120,10 +118,19 @@ public static void Main(string[] args)
 public static IWebHost BuildWebHost(string[] args) =>
     WebHost.CreateDefaultBuilder(args)
         .UseStartup<Startup>()
-        .UseNLog() // NLog: setup NLog for Dependency injection
+        .ConfigureAppConfiguration((builderContext, config) => {
+            IHostingEnvironment env = builderContext.HostingEnvironment;
+            config.AddJsonFile("appsettings.json", optional: false, reloadOnChange: true)
+            .AddJsonFile($"appsettings.{env.EnvironmentName}.json", optional: true, reloadOnChange: true)
+            .AddEnvironmentVariables();
+        })
+        .ConfigureLogging(logging =>
+        {
+            logging.ClearProviders();
+            logging.SetMinimumLevel(Microsoft.Extensions.Logging.LogLevel.Trace);
+        })
+        .UseNLog()  // NLog: setup NLog for Dependency injection
         .Build();
-
-
 ```
 
 ### 5. Write logs
