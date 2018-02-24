@@ -101,7 +101,7 @@ add `using NLog.Web;`
 public static void Main(string[] args)
 {
     // NLog: setup the logger first to catch all errors
-    var logger = LogManager.LoadConfiguration("NLog.config").GetCurrentClassLogger();
+    var logger = LogManager.LoadConfiguration("nlog.config").GetCurrentClassLogger();
     try
     {
         logger.Debug("init main");
