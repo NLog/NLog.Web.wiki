@@ -1,9 +1,10 @@
 ---
  ⚠️   Needs NLog.Web.AspNetCore 4.5+ needed (RC3)
-
 ---
  ℹ️  Missing the trace and/or debug logs? Set `ILoggingBuilder.SetMinimumLevel()`
-
+---
+----
+⚠️ ASP.NET Core ver. 1 -> go to [new tutorial](https://github.com/NLog/NLog.Web/wiki/Getting-started-with-ASP.NET-Core-2)
 ---
 
 ℹ️ See also [example in GitHub](https://github.com/NLog/NLog.Web/tree/master/examples/ASP.NET%20Core%202/Visual%20Studio%202017/ASP.NET%20Core%202%20-%20VS2017)
