@@ -30,7 +30,7 @@ and include NLog.config to be published
 ### 2. Create a nlog.config file. 
 More details of the log file are [here](https://github.com/NLog/NLog/wiki/Configuration-file).
 
-If you like to include other targets or layout renderers, check the  [Platform support](platform-support) table, as there is a limited set implemented. Check the column `NetStandard  1.3`. To read more about  NetStandard, see [the docs from Microsoft](https://docs.microsoft.com/en-us/dotnet/articles/standard/library)
+If you like to include other targets or layout renderers, check the  [Platform support](https://github.com/NLog/NLog/wiki/platform-support) table, as there is a limited set implemented. Check the column `NetStandard`. To read more about  NetStandard, see [the docs from Microsoft](https://docs.microsoft.com/en-us/dotnet/articles/standard/library)
 
 Please note the `<add assembly="NLog.Web.AspNetCore"/>`
 
