@@ -67,7 +67,7 @@ We use this example:
 
 More details of the config file are [here](https://github.com/NLog/NLog/wiki/Configuration-file).
 
-If you like to include other targets or layout renderers, check the  [Platform support](platform-support) table, as there is a limited set implemented. Check the column `NetStandard  1.3`. To read more about  NetStandard, see [the docs from Microsoft](https://docs.microsoft.com/en-us/dotnet/articles/standard/library)
+If you like to include other targets or layout renderers, check the  [Platform support](platform-support) table, as there is a limited set implemented. Check the column `NetStandard`. To read more about  NetStandard, see [the docs from Microsoft](https://docs.microsoft.com/en-us/dotnet/articles/standard/library)
 
 ### 3. Enable copy to bin folder
 
