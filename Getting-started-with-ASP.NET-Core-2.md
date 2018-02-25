@@ -8,7 +8,7 @@
  ℹ️  See also [example in GitHub](https://github.com/NLog/NLog.Web/tree/master/examples/ASP.NET%20Core%202/Visual%20Studio%202017/ASP.NET%20Core%202%20-%20VS2017)
 
 --- 
- ℹ️  ASP.NET Core ver. 1 -> go to [new tutorial](https://github.com/NLog/NLog.Web/wiki/Getting-started-with-ASP.NET-Core-2)
+ ℹ️  ASP.NET Core ver. 1 -> [go here](https://github.com/NLog/NLog.Web/wiki/Getting-started-with-ASP.NET-Core-(csproj---vs2017))
 
 ---
 
