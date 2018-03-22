@@ -97,7 +97,7 @@ or edit `.csproj` file manually and add:
 ### 4. Update program.cs
 Update the program.cs
 
-add `using NLog.Web;`
+add `using NLog.Web;` and `using Microsoft.Extensions.Logging;`
 
 ```c#
 public static void Main(string[] args)
