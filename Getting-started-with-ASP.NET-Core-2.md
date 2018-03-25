@@ -1,5 +1,5 @@
 ---
- ⚠️   Needs NLog.Web.AspNetCore 4.5+ (RC3)
+ ⚠️   Needs NLog.Web.AspNetCore 4.5+
 
 ---
  ℹ️  Missing the trace and/or debug logs? Set `ILoggingBuilder.SetMinimumLevel()`
