@@ -13,6 +13,7 @@
 ---
 
 .NET 4.6+ or .NET standard 2 are required
+
 ---
 
 How to use for ASP.NET Core with csproj (VS2017 only)
