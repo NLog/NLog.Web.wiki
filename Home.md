@@ -7,6 +7,7 @@ Welcome to the NLog.Web wiki!
 
 - For ASP.NET Core 2, only .NET Standard 2 and .NET 4.6+ are supported
 - For ASP.NET Core 1, only .NET Standard 1 and .NET 4.5.x are supported
+- See also https://docs.microsoft.com/en-us/dotnet/standard/net-standard
 
 ---
 
