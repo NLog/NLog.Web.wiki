@@ -23,8 +23,6 @@ Install the latest:
 
 NB: Update the NLog package if possible
 
-- NLog 4.5-rc for .NET Core (Note NLog 4.5-rc is still a pre-release)
-- NLog 4.x or 4.5-rc for ASP.NET Core on the .NET full framework
 
 ### 2. Create a nlog.config file. 
 Create nlog.config (lowercase all) file in the root of your project.
