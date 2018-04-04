@@ -36,8 +36,8 @@ Install the latest:
 in csproj:
 
 ```xml
-<PackageReference Include="NLog.Web.AspNetCore" Version="4.5.0" />
-<PackageReference Include="NLog" Version="4.5.0" />
+<PackageReference Include="NLog.Web.AspNetCore" Version="4.5.1" />
+<PackageReference Include="NLog" Version="4.5.1" />
 ```
 
 
