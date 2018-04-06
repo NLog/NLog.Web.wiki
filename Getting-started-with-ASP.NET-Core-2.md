@@ -55,6 +55,10 @@ We use this example:
       internalLogLevel="info"
       internalLogFile="c:\temp\internal-nlog.txt">
 
+  <!-- enable asp.net core layout renderers -->
+  <extensions>
+    <add assembly="NLog.Web.AspNetCore"/>
+  </extensions>
 
   <!-- the targets to write to -->
   <targets>
