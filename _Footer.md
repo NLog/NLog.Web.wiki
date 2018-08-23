@@ -1,1 +1,1 @@
-For general docs, check https://github.com/NLog/NLog
+For general docs, check https://github.com/NLog/NLog/wiki
