@@ -1,1 +1,1 @@
-c
+For general docs, check https://github.com/NLog/NLog
