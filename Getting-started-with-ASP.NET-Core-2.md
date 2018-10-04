@@ -24,23 +24,16 @@ In Visual Studio 2017.
 
 ### 1. Add dependency in csproj manually or using NuGet
 
-
 Install the latest:
-
-
 - NLog.Web.AspNetCore 4.5+
 - Update the NLog package if possible
-
-
 
 in csproj:
 
 ```xml
-<PackageReference Include="NLog.Web.AspNetCore" Version="4.5.1" />
-<PackageReference Include="NLog" Version="4.5.1" />
+<PackageReference Include="NLog.Web.AspNetCore" Version="4.5.4" />
+<PackageReference Include="NLog" Version="4.5.4" />
 ```
-
-
 
 ### 2. Create a nlog.config file. 
 Create nlog.config (lowercase all) file in the root of your project.
