@@ -25,7 +25,7 @@ In Visual Studio 2017.
 ### 1. Add dependency in csproj manually or using NuGet
 
 Install the latest:
-- [NLog.Web.AspNetCore](https://www.nuget.org/packages/NLog.Web.AspNetCore/) 4.5+
+- [NLog.Web.AspNetCore](https://www.nuget.org/packages/NLog.Web.AspNetCore/) 4.8+
 - Update the [NLog](https://www.nuget.org/packages/NLog/) package if possible
 
 in csproj:
