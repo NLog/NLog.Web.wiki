@@ -106,7 +106,7 @@ public static void Main(string[] args)
     try
     {
         logger.Debug("init main");
-        BuildWebHost(args).Run(); 
+        BuildWebHost(args).Build().Run(); 
     }
     catch (Exception ex)
     {
@@ -121,7 +121,7 @@ public static void Main(string[] args)
     }
 }
 
-public static IWebHost BuildWebHost(string[] args) =>
+public static IWebHostBuilder BuildWebHost(string[] args) =>
     WebHost.CreateDefaultBuilder(args)
         .UseStartup<Startup>()
         .ConfigureLogging(logging =>
@@ -129,8 +129,7 @@ public static IWebHost BuildWebHost(string[] args) =>
             logging.ClearProviders();
             logging.SetMinimumLevel(Microsoft.Extensions.Logging.LogLevel.Trace);
         })
-        .UseNLog()  // NLog: setup NLog for Dependency injection
-        .Build();
+        .UseNLog();  // NLog: setup NLog for Dependency injection
 ```
 
 ### 5. Configure appsettings.json
