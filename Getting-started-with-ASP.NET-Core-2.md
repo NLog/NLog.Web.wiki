@@ -1,4 +1,8 @@
 ---
+
+DOES NOT WORK WITH .NET CORE DON'T USE!  NLOG.WEB IS FRAMEWORK PLEASE DELETE PAGE
+
+---
  ⚠️   Needs NLog.Web.AspNetCore 4.5+
 
 ---
