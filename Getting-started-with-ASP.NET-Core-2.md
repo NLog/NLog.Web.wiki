@@ -98,6 +98,7 @@ Update the program.cs
 
 ```c#
 using NLog.Web.AspNetCore;
+using Microsoft.Extensions.Logging;
 
 public static void Main(string[] args)
 {
