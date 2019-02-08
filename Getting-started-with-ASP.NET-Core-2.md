@@ -1,8 +1,4 @@
 ---
-
-DOES NOT WORK WITH .NET CORE DON'T USE!  NLOG.WEB IS FRAMEWORK PLEASE DELETE PAGE
-
----
  ⚠️   Needs NLog.Web.AspNetCore 4.5+
 
 ---
@@ -100,9 +96,9 @@ or edit `.csproj` file manually and add:
 ### 4. Update program.cs
 Update the program.cs
 
-add `using NLog.Web;` and `using Microsoft.Extensions.Logging;`
-
 ```c#
+using NLog.Web.AspNetCore;
+
 public static void Main(string[] args)
 {
     // NLog: setup the logger first to catch all errors
