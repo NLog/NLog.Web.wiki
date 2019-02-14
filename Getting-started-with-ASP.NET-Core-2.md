@@ -45,7 +45,7 @@ We use this example:
 <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       autoReload="true"
-      internalLogLevel="info"
+      internalLogLevel="Info"
       internalLogFile="c:\temp\internal-nlog.txt">
 
   <!-- enable asp.net core layout renderers -->
@@ -70,7 +70,7 @@ We use this example:
     <logger name="*" minlevel="Trace" writeTo="allfile" />
 
     <!--Skip non-critical Microsoft logs and so log only own logs-->
-    <logger name="Microsoft.*" maxLevel="Info" final="true" /> <!-- BlackHole without writeTo -->
+    <logger name="Microsoft.*" maxlevel="Info" final="true" /> <!-- BlackHole without writeTo -->
     <logger name="*" minlevel="Trace" writeTo="ownFile-web" />
   </rules>
 </nlog>
