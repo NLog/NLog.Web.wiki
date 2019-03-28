@@ -84,7 +84,7 @@ If you like to include other targets or layout renderers, check the  [Platform s
 
 Enable copy to bin folder for nlog.config
 
-![image](https://user-images.githubusercontent.com/5808377/31509268-36c82ca6-af81-11e7-8194-bd9bb1cbb570.png)
+![NLogConfig](https://user-images.githubusercontent.com/3176592/55145018-3fb48f80-5142-11e9-9c2f-3fe3ea5f0fd5.png)
 
 or edit `.csproj` file manually and add:
 ```xml
