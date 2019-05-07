@@ -107,7 +107,7 @@ public static void Main(string[] args)
     try
     {
         logger.Debug("init main");
-        BuildWebHost(args).Build().Run(); 
+        CreateWebHostBuilder(args).Build().Run(); 
     }
     catch (Exception ex)
     {
