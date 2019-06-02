@@ -304,3 +304,7 @@ When starting the ASP.NET Core website, we get two files:
 2017-10-10 23:42:21.6943|7|DEBUG|Microsoft.AspNetCore.Server.Kestrel.Transport.Libuv|Connection id "0HL8G4U42CK64" sending FIN. 
 2017-10-10 23:42:21.6943|2|DEBUG|Microsoft.AspNetCore.Server.Kestrel|Connection id "0HL8G4U42CK64" stopped. 
 ```
+
+## Configure NLog Targets for output
+
+Next step, see [Configure NLog](https://github.com/NLog/NLog/wiki/Configure-NLog)
