@@ -122,7 +122,7 @@ public static void Main(string[] args)
     }
 }
 
-public static IWebHostBuilder BuildWebHost(string[] args) =>
+public static IWebHostBuilder CreateWebHostBuilder(string[] args) =>
     WebHost.CreateDefaultBuilder(args)
         .UseStartup<Startup>()
         .ConfigureLogging(logging =>
