@@ -1,3 +1,6 @@
+![NLog](https://nlog-project.org/images/NLog.png)
+
+
 Welcome to the NLog.Web wiki!
 
 ---
