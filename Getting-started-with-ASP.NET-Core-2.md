@@ -1,1 +1,1 @@
-Moved here: https://github.com/NLog/NLog/wiki/Tutorial-ASP.NET-Core-2
+Moved here: https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-2
