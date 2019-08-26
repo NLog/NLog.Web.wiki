@@ -14,6 +14,6 @@ The following is advised:
         }
     }
 }
-
 ```
 
+ ⚠️  Make sure also to check any environment specific `appsettings.json`. Ex. `appsettings.development.json`  
