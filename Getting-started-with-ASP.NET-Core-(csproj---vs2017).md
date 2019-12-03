@@ -2,7 +2,7 @@ How to use for ASP.NET Core 1 with csproj (VS2017 only).
 
 Looking for project.json (note, deprecated by Microsoft), check [project.json version of this tutorial](https://github.com/NLog/NLog.Web/wiki/Getting-started-with-ASP.NET-Core-(project.json))
 
-For ASP.NET Core 2, check the [ASP.NET Core 2 NLog tutorial](https://github.com/NLog/NLog.Web/wiki/Getting-started-with-ASP.NET-Core-2)
+For ASP.NET Core 2, check the [ASP.NET Core 2 NLog tutorial](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-2)
 
 Note: For ASP.NET Core 1, only .NET Standard 1 and .NET 4.5.x are supported
 
