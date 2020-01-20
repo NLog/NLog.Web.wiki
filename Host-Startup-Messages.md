@@ -71,6 +71,8 @@ AspNetCore v2.1 WebHostBuilder can be configured to disable the direct output to
 
 This is similar to adding this environment variable: ASPNETCORE_SUPPRESSSTATUSMESSAGES = TRUE
 
+See also [Suppressing the startup and shutdown messages in ASP.NET Core](https://andrewlock.net/suppressing-the-startup-and-shutdown-messages-in-asp-net-core/)
+
 ## Suppressing Startup Messages in AspNetCore v3
 AspNetCore v3 HostBuilder can be configured to disable output to `Microsoft.Hosting.Lifetime`-Logger:
 
@@ -86,3 +88,5 @@ public class Startup
 ```
 
 This will also prevent NLog from receiving the output.
+
+See also [ASP.NET Core 3.0: structured logging for startup messages](https://andrewlock.net/new-in-aspnetcore-3-structured-logging-for-startup-messages/)
