@@ -16,7 +16,7 @@ info: Microsoft.Hosting.Lifetime[0]
       Application started. Press Ctrl+C to shut down.
 ```
 
-The hosting application (Visual Studio / Docker / IIS) will hook into the console output, and will fail to recognize the application as running if this output is not generated (Long delays or nothing happening).
+The hosting application (Visual Studio / IIS / Docker / Azure Container) will hook into the console output, and will fail to recognize the application as running if this output is not generated (Long delays or nothing happening).
 
 ## Setup NLog Console Logger in AspNetCore v3
 Extending the `NLog.config` from the [AspNetCore v3 Wiki](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-3), so the NLog Console will output the Lifetime Startup Messages:
