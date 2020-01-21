@@ -1,4 +1,4 @@
-# Host Lifetime Startup Messages
+# Hosting Lifetime Startup Messages
 AspNetCore v2 applications will print the following magic messages directly to Console:
 ```
 Now listening on: https://[::]:443
