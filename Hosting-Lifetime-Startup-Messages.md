@@ -18,6 +18,27 @@ info: Microsoft.Hosting.Lifetime[0]
 
 The hosting application (Visual Studio / IIS / Docker / Azure Container) will hook into the console output, and will fail to recognize the application as running if this output is not generated (Long delays or nothing happening).
 
+Because ASP.NET Core 3 now uses the MEL-ILogger to write these messages, then it is important to NOT discard the output from the `Microsoft.Hosting.Lifetime`-Logger.
+
+## Setup Microsoft Extension Logging Filtering
+The Microsoft Extension Logging is by default very chatty even on Info-Level, so many setup filters to only output warnings (or higher severity) from `Microsoft.*`-Loggers. This will also discard the important startup messages from the `Microsoft.Hosting.Lifetime`-Logger.
+
+Example of `appsettings.json` with special filter rule for `Microsoft.Hosting.Lifetime`:
+```json
+{
+  "Logging": {
+    "IncludeScopes": false,
+    "LogLevel": {
+      "Default": "Trace",
+      "Microsoft": "Warning",
+      "Microsoft.Hosting.Lifetime": "Information"
+    }
+  },
+  "AllowedHosts": "*"
+}
+```
+
+
 ## Setup NLog Console Logger in AspNetCore v3
 Extending the `NLog.config` from the [AspNetCore v3 Wiki](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-3), so the NLog Console will output the Lifetime Startup Messages:
 
