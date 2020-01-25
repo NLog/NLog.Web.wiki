@@ -72,7 +72,7 @@ Extending the `NLog.config` from the [AspNetCore v3 Wiki](https://github.com/NLo
     <logger name="*" minlevel="Trace" writeTo="allfile" />
 
     <!--Output hosting lifetime messages to make Docker / Visual Studio happy -->
-    <logger name="Microsoft.Hosting.Lifetime" level="Info" writeTo="lifetimeConsole, ownFile-web" final="true" /> 
+    <logger name="Microsoft.Hosting.Lifetime" level="Info" writeTo="lifetimeConsole, ownFile-web" /> 
     <!--Skip non-critical Microsoft logs and so log only own logs-->
     <logger name="Microsoft.*" maxlevel="Info" final="true" /> <!-- BlackHole without writeTo -->
     <logger name="*" minlevel="Trace" writeTo="ownFile-web" />
