@@ -1,4 +1,4 @@
-Missing the trace en debug logs in .NET Core 2? 
+Missing the trace end debug logs in .NET Core 2? 
 
 Check your `appsettings.json`
 
