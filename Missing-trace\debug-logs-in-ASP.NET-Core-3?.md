@@ -1,4 +1,4 @@
-Missing the trace en debug logs in ASP.NET Core 3? 
+Missing the trace and debug logs in ASP.NET Core 3? 
 
 Check your `appsettings.json`
 
