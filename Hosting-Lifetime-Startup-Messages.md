@@ -16,7 +16,14 @@ info: Microsoft.Hosting.Lifetime[0]
       Application started. Press Ctrl+C to shut down.
 ```
 
-The hosting application (Visual Studio / IIS / Docker / Azure Container) will hook into the console output, and will fail to recognize the application as running if this output is not generated (Long delays or nothing happening).
+The hosting application (Visual Studio / IIS / Docker / Azure Container) will hook into the console output, and will fail to recognize the application as running if this output is not generated (Long delays or nothing happening). Ex. Visual Studio Code uses this `serverReadyAction` filter by default:
+
+```json
+"serverReadyAction": {
+     "action": "openExternally",
+     "pattern": "^\\s*Now listening on:\\s+(https?://\\S+)"                
+}
+```
 
 Because ASP.NET Core 3 now uses the MEL-ILogger to write these messages, then it is important to NOT discard the output from the `Microsoft.Hosting.Lifetime`-Logger.
 
