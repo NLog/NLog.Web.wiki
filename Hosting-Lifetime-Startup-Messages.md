@@ -49,7 +49,7 @@ Example of `appsettings.json` with special filter rule for `Microsoft.Hosting.Li
 ## Setup NLog Console Logger in AspNetCore v3
 Extending the `NLog.config` from the [AspNetCore v3 Wiki](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-3), so the NLog Console will output the Lifetime Startup Messages:
 
-```
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
