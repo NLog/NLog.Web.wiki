@@ -87,6 +87,8 @@ Extending the `NLog.config` from the [AspNetCore v3 Wiki](https://github.com/NLo
 </nlog>
 ```
 
+See also: [NLog Console vs. AddConsole](https://github.com/NLog/NLog.Extensions.Logging/wiki/NLog-Console-and-AddConsole).
+
 ## Suppressing Startup Messages in AspNetCore v2.1
 AspNetCore v2.1 WebHostBuilder can be configured to disable the direct output to Console:
 
