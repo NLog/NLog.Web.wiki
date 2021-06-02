@@ -9,6 +9,7 @@ Welcome to the NLog.Web wiki!
 - ASP.NET Core 2 is supported using NetStandard2.0 for platforms NetCoreApp2 + NetCoreApp2.1 + .NET 4.6.1
 - ASP.NET Core 1 is supported using NetStandard1.5 for platforms NetCoreApp1 + NetCoreApp1.1 + .NET 4.5.1
 
+- ASP.NET MVC Legacy applications should use [NLog.Web](https://www.nuget.org/packages/NLog.Web)-nuget-package for all version of .NET Framework.
 ---
 
 - [Getting started with ASP.NET Core 5](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-5). See also [Missing the trace/debug logs in ASP.NET Core 5?](https://github.com/NLog/NLog.Web/wiki/Missing-trace%5Cdebug-logs-in-ASP.NET-Core-5%3F)
