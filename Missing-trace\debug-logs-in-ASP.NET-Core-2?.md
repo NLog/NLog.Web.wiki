@@ -7,7 +7,6 @@ The following is advised:
 ```json
 {
     "Logging": {
-        "IncludeScopes": false,
         "LogLevel": {
             "Default": "Trace",
             "Microsoft": "Information"
