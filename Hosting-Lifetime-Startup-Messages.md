@@ -70,7 +70,7 @@ Extending the `NLog.config` from the [AspNetCore v3 Wiki](https://github.com/NLo
             layout="${longdate}|${event-properties:item=EventId_Id}|${uppercase:${level}}|${logger}|${message} ${exception:format=tostring}|url: ${aspnet-request-url}|action: ${aspnet-mvc-action}" />
 
     <target xsi:type="Console" name="lifetimeConsole"
-            layout="${level:truncate=4:tolower=true}\: ${logger}[0]${newline}      ${message}" />
+            layout="${level:truncate=4:lowercase=true}: ${logger}[0]${newline}      ${message}" />
   </targets>
 
   <!-- rules to map from logger name to target -->
