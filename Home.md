@@ -12,6 +12,7 @@ Welcome to the NLog.Web wiki!
 - ASP.NET MVC Legacy applications should use [NLog.Web](https://www.nuget.org/packages/NLog.Web)-nuget-package for all version of .NET Framework.
 ---
 
+- [Getting started with ASP.NET Core 6](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-6). See also [Missing the trace/debug logs in ASP.NET Core 6?](https://github.com/NLog/NLog.Web/wiki/Missing-trace%5Cdebug-logs-in-ASP.NET-Core-5%3F)
 - [Getting started with ASP.NET Core 5](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-5). See also [Missing the trace/debug logs in ASP.NET Core 5?](https://github.com/NLog/NLog.Web/wiki/Missing-trace%5Cdebug-logs-in-ASP.NET-Core-5%3F)
 - [Getting started with ASP.NET Core 3](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-3). See also [Missing the trace/debug logs in ASP.NET Core 3?](https://github.com/NLog/NLog.Web/wiki/Missing-trace%5Cdebug-logs-in-ASP.NET-Core-3%3F)
 - [Getting started with ASP.NET Core 2](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-2). See also [Missing the trace/debug logs in ASP.NET Core 2?](https://github.com/NLog/NLog.Web/wiki/Missing-trace%5Cdebug-logs-in-ASP.NET-Core-2%3F)
