@@ -70,7 +70,7 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
 }
 ```
 
-Configure Log-File with [W3CExtendedLogLayout](https://github.com/NLog/NLog/wiki/W3CExtendedLogLayout) like this in NLog.config:
+Configure W3C Log-File with [W3CExtendedLogLayout](https://github.com/NLog/NLog/wiki/W3CExtendedLogLayout) like this in NLog.config:
 
 ```xml
 <nlog throwConfigExceptions="true">
@@ -88,7 +88,7 @@ Configure Log-File with [W3CExtendedLogLayout](https://github.com/NLog/NLog/wiki
 </nlog>
 ```
 
-Configure Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/JsonLayout) like this in NLog.config:
+Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/JsonLayout) like this in NLog.config:
 
 ```xml
 <nlog throwConfigExceptions="true">
@@ -128,7 +128,7 @@ Install NLog.Web nuget-package for classic ASP.NET and activate like this (`Glob
 
 Alternative can implement HTTP-request-logging using [Action Filters](Log-HTTP-calls).
 
-Configure Log-File with [W3CExtendedLogLayout](https://github.com/NLog/NLog/wiki/W3CExtendedLogLayout) like this in NLog.config:
+Configure W3C Log-File with [W3CExtendedLogLayout](https://github.com/NLog/NLog/wiki/W3CExtendedLogLayout) like this in NLog.config:
 
 ```xml
 <nlog throwConfigExceptions="true">
@@ -146,7 +146,7 @@ Configure Log-File with [W3CExtendedLogLayout](https://github.com/NLog/NLog/wiki
 </nlog>
 ```
 
-Configure Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/JsonLayout) like this in NLog.config:
+Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/JsonLayout) like this in NLog.config:
 
 ```xml
 <nlog throwConfigExceptions="true">
