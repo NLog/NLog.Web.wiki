@@ -98,8 +98,8 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
   <targets>
     <target type="file" name="http-file" filename="HttpRequests-JSON.log">
         <layout xsi:type="JsonLayout" includeAllProperties="true" maxRecursionLimit="1">
-          <attribute name="loglevel" layout="${level}" />
           <attribute name="timestamp" layout="${date:format=o}" />
+          <attribute name="loglevel" layout="${level}" />
           <attribute name="url" layout="${aspnet-request-url}" />
           <attribute name="exception" layout="${exception:format=tostring}" />
         </layout>
@@ -157,8 +157,8 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
   <targets>
     <target type="file" name="http-file" filename="HttpRequests-JSON.log">
         <layout xsi:type="JsonLayout" includeAllProperties="true" maxRecursionLimit="1">
-          <attribute name="loglevel" layout="${level}" />
           <attribute name="timestamp" layout="${date:format=o}" />
+          <attribute name="loglevel" layout="${level}" />
           <attribute name="url" layout="${aspnet-request-url}" />
           <attribute name="exception" layout="${exception:format=tostring}" />
         </layout>
