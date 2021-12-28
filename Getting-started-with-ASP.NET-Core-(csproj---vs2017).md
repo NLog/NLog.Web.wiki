@@ -1,4 +1,4 @@
-## How to use for ASP.NET Core 1 with csproj (VS2017 only). 
+## How to use for ASP.NET Core 1 with csproj (VS2017 only)
 
 This tutorial is for ASP.NET Core 1 (only .NET Standard 1 and .NET 4.5.x are supported)
 
