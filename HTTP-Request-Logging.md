@@ -101,6 +101,7 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
           <attribute name="loglevel" layout="${level}" />
           <attribute name="timestamp" layout="${date:format=o}" />
           <attribute name="url" layout="${aspnet-request-url}" />
+          <attribute name="exception" layout="${exception:format=tostring}" />
         </layout>
     </target>
   </targets>
@@ -159,6 +160,7 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
           <attribute name="loglevel" layout="${level}" />
           <attribute name="timestamp" layout="${date:format=o}" />
           <attribute name="url" layout="${aspnet-request-url}" />
+          <attribute name="exception" layout="${exception:format=tostring}" />
         </layout>
     </target>
   </targets>
