@@ -100,7 +100,7 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
         <layout xsi:type="JsonLayout" includeAllProperties="true" maxRecursionLimit="1">
           <attribute name="loglevel" layout="${level}" />
           <attribute name="timestamp" layout="${date:format=o}" />
-          <attribute name="message" layout="${message}" />
+          <attribute name="url" layout="${aspnet-request-url}" />
         </layout>
     </target>
   </targets>
@@ -158,7 +158,7 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
         <layout xsi:type="JsonLayout" includeAllProperties="true" maxRecursionLimit="1">
           <attribute name="loglevel" layout="${level}" />
           <attribute name="timestamp" layout="${date:format=o}" />
-          <attribute name="message" layout="${message}" />
+          <attribute name="url" layout="${aspnet-request-url}" />
         </layout>
     </target>
   </targets>
