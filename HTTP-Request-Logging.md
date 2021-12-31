@@ -61,7 +61,7 @@ public void ConfigureServices(IServiceCollection services)
 See also: https://docs.microsoft.com/en-us/aspnet/core/fundamentals/w3c-logger/?view=aspnetcore-6.0
 
 ## Request Logging Middleware introduced with NLog5
-Install NLog.Web.AspNetCore nuget-package and activate the middleware like this:
+Install NLog.Web.AspNetCore nuget-package and activate the middleware like this (`Startup.cs`):
 
 ```c#
 public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
