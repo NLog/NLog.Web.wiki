@@ -18,6 +18,7 @@ Welcome to the NLog.Web wiki!
 
 - ASP.NET MVC Legacy applications should use [NLog.Web](https://www.nuget.org/packages/NLog.Web)-nuget-package for all version of .NET Framework.
 - [Supported layout renderers for ASP.NET](https://nlog-project.org/config/?tab=layout-renderers&search=package:nlog.web)
+- [HTTP-Request-Logging](HTTP-Request-Logging)
 - NLog 5.0 requires that NLog.config must include NLog.Web in extensions:
 ```xml
   <!-- enable ASP.NET layout renderers -->
@@ -25,6 +26,5 @@ Welcome to the NLog.Web wiki!
     <add assembly="NLog.Web"/>
   </extensions>
 ```
-- [HTTP-Request-Logging](HTTP-Request-Logging)
 
 For general usage of NLog:  [NLog wiki](https://github.com/NLog/NLog/wiki)
