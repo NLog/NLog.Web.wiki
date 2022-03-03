@@ -15,7 +15,11 @@ The following is advised:
   },
   "AllowedHosts": "*"
 }
-
 ```
 
  ⚠️  Make sure also to check any environment specific `appsettings.json`. Ex. `appsettings.development.json`  
+
+Notice NLog.Web.AspNetCore ver. 4.12 introduces the new options `ReplaceLoggerFactory` and `RemoveLoggerFactoryFilter` for `NLogAspNetCoreOptions`. This allows NLog to be excluded from any filtering configured for Microsoft LoggerFactory. Example:
+```c#
+.UseNLog(new NLogAspNetCoreOptions() { RemoveLoggerFactoryFilter = true });
+```
