@@ -87,7 +87,7 @@ Extending the `NLog.config` from the [AspNetCore v3 Wiki](https://github.com/NLo
 </nlog>
 ```
 
-Notice that [NLog.Extensions.Logging](https://www.nuget.org/packages/NLog.Extensions.Logging/) v1.7.5 introduces the layout-renderer [${MicrosoftConsoleLayout}](https://github.com/NLog/NLog/wiki/MicrosoftConsoleLayout), so one can replace the NLog config variables `${MicrosoftLayout}` + `${MicrosoftLevel}` with that.
+Notice that [NLog.Extensions.Logging](https://www.nuget.org/packages/NLog.Extensions.Logging/) v1.7.5 introduces the layout-renderer [${MicrosoftConsoleLayout}](https://github.com/NLog/NLog/wiki/MicrosoftConsoleLayout). It can be used like this: `<target xsi:type="Console" name="lifetimeConsole" layout="${MicrosoftConsoleLayout}" />`
 
 See also: [NLog Console vs. AddConsole](https://github.com/NLog/NLog.Extensions.Logging/wiki/NLog-Console-and-AddConsole).
 
