@@ -87,6 +87,8 @@ Extending the `NLog.config` from the [AspNetCore v3 Wiki](https://github.com/NLo
 </nlog>
 ```
 
+Notice that [NLog.Extensions.Logging](https://www.nuget.org/packages/NLog.Extensions.Logging/) v1.7.5 introduces the layout-renderer [${MicrosoftConsoleLayout}](https://github.com/NLog/NLog/wiki/MicrosoftConsoleLayout), so one can replace the NLog config variables `${MicrosoftLayout}` + `${MicrosoftLevel}` with that.
+
 See also: [NLog Console vs. AddConsole](https://github.com/NLog/NLog.Extensions.Logging/wiki/NLog-Console-and-AddConsole).
 
 ## Suppressing Startup Messages in AspNetCore v2.1
