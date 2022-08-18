@@ -19,7 +19,7 @@ The following is advised:
 
  ⚠️  Make sure also to check any environment specific `appsettings.json`. Ex. `appsettings.development.json`  
 
-Notice NLog.Web.AspNetCore ver. 4.12 introduces the new options `ReplaceLoggerFactory` and `RemoveLoggerFactoryFilter` for `NLogAspNetCoreOptions`. This allows NLog to be excluded from any filtering configured for Microsoft LoggerFactory. Example:
+Notice NLog.Web.AspNetCore ver. 5 will by default ignore any filters configured in appsettings.json for Microsoft LoggerFactory. The options `ReplaceLoggerFactory` and `RemoveLoggerFactoryFilter` in `NLogAspNetCoreOptions` can be used to re-enable the old behavior. Example:
 ```c#
-.UseNLog(new NLogAspNetCoreOptions() { RemoveLoggerFactoryFilter = true });
+.UseNLog(new NLogAspNetCoreOptions() { RemoveLoggerFactoryFilter = false });
 ```
