@@ -128,6 +128,8 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
 </nlog>
 ```
 
+Note to include the HTTP Posted Body, then one can use `${aspnet-request-posted-body}` together with [NLogRequestPostedBodyMiddleware](https://github.com/NLog/NLog/wiki/AspNet-Request-posted-body-layout-renderer).
+
 ## Request Logging HttpModule introduced with NLog5
 Install NLog.Web nuget-package for classic ASP.NET and activate like this (`Global.asax`)
 
@@ -187,4 +189,4 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
 </nlog>
 ```
 
-Note to include the HTTP Posted Body, then one can use `${aspnet-request-posted-body}` together with [NLogRequestPostedBodyMiddleware](https://github.com/NLog/NLog/wiki/AspNet-Request-posted-body-layout-renderer).
+Note to include the HTTP Posted Body, then one can use `${aspnet-request-posted-body}` together with [NLogRequestPostedBodyModule](https://github.com/NLog/NLog/wiki/AspNet-Request-posted-body-layout-renderer).
