@@ -31,6 +31,23 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
+This can be combined with [NLog JsonLayout](https://github.com/NLog/NLog/wiki/Jsonlayout) to output the HTTP-request/response in structured format:
+
+```xml
+<nlog>
+     <targets>
+         <target type="file" name="http-file" filename="HttpRequests-JSON.log">
+             <layout type="JsonLayout" includeEventProperties="true" includeScopeProperties="true" excludeProperties="${originalformat}" />
+         </target>
+     </target>
+     <rules>
+         <rule logger="Microsoft.AspNetCore.HttpLogging.HttpLoggingMiddleware" minLevel="Trace" writeTo="http-file" />
+     </rules>
+</nlog>
+```
+
+Notice the Microsoft HttpLoggingMiddleware outputs both a request-LogEvent and response-LogEvent for each HttpRequest.
+
 See also: https://docs.microsoft.com/en-us/aspnet/core/fundamentals/http-logging/?view=aspnetcore-6.0
 
 ## UseW3CLogging introduced with NET6
