@@ -28,4 +28,6 @@ protected void Application_Start()
 }
 ```
 
-To log the URL, use for example `${aspnet-request:serverVariable=HTTP_URL}`, See [wiki](https://github.com/NLog/NLog/wiki/Layout-Renderers#nlogweb-package-)
+To log the URL, then include `${aspnet-request:serverVariable=HTTP_URL}` in the NLog Target Layout. See also [NLog.Web LayoutRenderers](https://nlog-project.org/config/?tab=layouts&search=package:nlog.web.aspnetcore)
+
+See also [[HTTP Request Logging]] using `NLogRequestLoggingModule`.
