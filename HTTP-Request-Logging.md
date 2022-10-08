@@ -186,3 +186,5 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
   </rules>
 </nlog>
 ```
+
+Note to include the HTTP Posted Body, then one can use `${aspnet-request-posted-body}` together with [NLogRequestPostedBodyMiddleware](https://github.com/NLog/NLog/wiki/AspNet-Request-posted-body-layout-renderer).
