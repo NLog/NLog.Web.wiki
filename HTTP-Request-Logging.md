@@ -1,3 +1,5 @@
+> ⚠️ HTTP Logging can potentially log personally identifiable information (PII). Consider the risk and avoid logging sensitive information.
+
 # Contents
 - [ASP.NET Core - UseHttpLogging introduced with .NET6](#usehttplogging-introduced-with-net6)
 - [ASP.NET Core - UseW3CLogging introduced with .NET6](#usew3clogging-introduced-with-net6)
