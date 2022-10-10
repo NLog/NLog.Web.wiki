@@ -130,7 +130,7 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
 </nlog>
 ```
 
-Note to include thee HTTP Request Duration, then one can use `${aspnet-request-duration}` that outputs total milliseconds. See also [NLog.Web.AspNetCore LayoutRenderers](https://nlog-project.org/config/?tab=layout-renderers&search=package:nlog.web.aspnetcore)
+Note to include the HTTP Request Duration, then one can use `${aspnet-request-duration}` that outputs total milliseconds. See also [NLog.Web.AspNetCore LayoutRenderers](https://nlog-project.org/config/?tab=layout-renderers&search=package:nlog.web.aspnetcore)
 
 Note to include the HTTP Posted Body, then one can use `${aspnet-request-posted-body}` together with [NLogRequestPostedBodyMiddleware](https://github.com/NLog/NLog/wiki/AspNet-Request-posted-body-layout-renderer).
 
@@ -193,6 +193,6 @@ Configure JSON Log-File with [JsonLayout](https://github.com/NLog/NLog/wiki/Json
 </nlog>
 ```
 
-Note to include thee HTTP Request Duration, then one can use `${aspnet-request-duration}` that outputs total milliseconds. See also [NLog.Web LayoutRenderers](https://nlog-project.org/config/?tab=layout-renderers&search=package:nlog.web)
+Note to include the HTTP Request Duration, then one can use `${aspnet-request-duration}` that outputs total milliseconds. See also [NLog.Web LayoutRenderers](https://nlog-project.org/config/?tab=layout-renderers&search=package:nlog.web)
 
 Note to include the HTTP Posted Body, then one can use `${aspnet-request-posted-body}` together with [NLogRequestPostedBodyModule](https://github.com/NLog/NLog/wiki/AspNet-Request-posted-body-layout-renderer).
