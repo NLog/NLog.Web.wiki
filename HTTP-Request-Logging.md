@@ -9,6 +9,8 @@
 ## UseHttpLogging introduced with NET6
 .NET 6 includes a middleware implementation that captures HTTP request context as LogEvent Properties.
 
+Use the [LoggingFields](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.httplogging.httploggingfields)-property to control how much data to capture. Including `RequestBody` and `ResponseBody` has performance implications, as it requires buffering the entire body.
+
 The logger category-name become `Microsoft.AspNetCore.HttpLogging.HttpLoggingMiddleware`
 
 ```c#
