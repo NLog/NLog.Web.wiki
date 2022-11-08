@@ -26,8 +26,8 @@ Notice NLog.Web.AspNetCore ver. 5+ will by default ignore any filters configured
 The recommended solution is updating the NLog configuration to include the wanted filtering:
 ```xml
 <rules>
-    <logger name="System.*" finalMinLevel="Warn" />    <!-- Insert in the top -->
-    <logger name="Microsoft.*" finalMinLevel="Warn" /> <!-- Insert in the top -->
+    <logger name="System.*" finalMinLevel="Warn" />    <!-- Insert at the top -->
+    <logger name="Microsoft.*" finalMinLevel="Warn" /> <!-- Insert at the top -->
 
     <!-- Everything else -->
 </rules>
