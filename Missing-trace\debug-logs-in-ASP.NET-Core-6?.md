@@ -23,3 +23,13 @@ Notice NLog.Web.AspNetCore ver. 5+ will by default ignore any filters configured
 ```c#
 .UseNLog(new NLogAspNetCoreOptions() { RemoveLoggerFactoryFilter = false });
 ```
+The recommended solution is updating the NLog configuration to include the necessary filtering:
+```xml
+<rules>
+    <logger name="System.*" finalMinLevel="Warn" />    <!-- Insert in the top -->
+    <logger name="Microsoft.*" finalMinLevel="Warn" /> <!-- Insert in the top -->
+
+    <!-- Everything else -->
+</rules>
+```
+See also: https://nlog-project.org/2021/08/25/nlog-5-0-preview1-ready.html#nlogextensionslogging-without-any-filter
