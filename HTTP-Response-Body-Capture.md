@@ -107,18 +107,18 @@ namespace NLog.Web
     /// Usage: app.UseMiddleware&lt;NLogResponseBodyMiddleware&gt;(); where app is an IApplicationBuilder
     ///
     /// Inject the NLogResponseBodyMiddlewareOption in the IoC if wanting to override default values for constructor
-	///
-	/// Then add {aspnet-item:variable=nlog-aspnet-response-body} in your NLog.config
-	///
-	/// This class requires the NuGet Package Microsoft.IO.RecyclableMemoryStream to build
-	/// and also NLog, and NLog.Web.AspNetCore NuGet Packages
+    ///
+    /// Then add {aspnet-item:variable=nlog-aspnet-response-body} in your NLog.config
+    ///
+    /// This class requires the NuGet Package Microsoft.IO.RecyclableMemoryStream to build
+    /// and also NLog, and NLog.Web.AspNetCore NuGet Packages
     /// </summary>
     public class NLogResponseBodyMiddleware
     {
-		/// <summary>
-		/// Use {aspnet-item:variable=nlog-aspnet-response-body} in your NLog.config
-		/// </summary>
-		public static readonly string NLogResponseBodyKey = "nlog-aspnet-response-body";
+        /// <summary>
+        /// Use {aspnet-item:variable=nlog-aspnet-response-body} in your NLog.config
+        /// </summary>
+        public static readonly string NLogResponseBodyKey = "nlog-aspnet-response-body";
 		
         private readonly RequestDelegate _next;
 		
@@ -128,7 +128,7 @@ namespace NLog.Web
         // According to the articles, this should be used as a static and not as an instance.
         // This will manage a pool of MemoryStream instead of creating a new MemoryStream every response.
         // Otherwise we will end up doing new MemoryStream 1000s of time a minute
-		// This requires the NuGet Package Microsoft.IO.RecyclableMemoryStream
+        // This requires the NuGet Package Microsoft.IO.RecyclableMemoryStream
         private static readonly RecyclableMemoryStreamManager MemoryStreamManager = new RecyclableMemoryStreamManager();
 
         /// <summary>
@@ -170,20 +170,20 @@ namespace NLog.Web
                     await _next(context).ConfigureAwait(false);
 					
                     // Should we retain the response based on the content length and content type
-					// By default content length should be <=30KB
+                    // By default content length should be <=30KB
                     if (_options.ShouldRetain(context))
                     {
-						// This next line enables NLog to log the response
-						var responseBody = await GetString(memoryStream).ConfigureAwait(false);
-						
-						// Only save the response body if there is one
-						if (!string.IsNullOrEmpty(responseBody))
-						{
-							context.Items[NLogResponseBodyKey] = responseBody;
-						}
+                        // This next line enables NLog to log the response
+                        var responseBody = await GetString(memoryStream).ConfigureAwait(false);
+
+			// Only save the response body if there is one
+			if (!string.IsNullOrEmpty(responseBody))
+			{
+			    context.Items[NLogResponseBodyKey] = responseBody;
+			}
                     }
 					
-					// Copy the contents of the memory stream back to the true response stream
+                    // Copy the contents of the memory stream back to the true response stream
                     await memoryStream.CopyToAsync(originalStream).ConfigureAwait(false);
                 }
             }
