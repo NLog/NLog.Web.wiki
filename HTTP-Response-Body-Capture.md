@@ -5,6 +5,7 @@ Render the posted body, e.g. FORM or Ajax POST
 ## Remarks
 
 - Will buffer the input-stream (if allowed) and capture the posted-body as string-value in the HttpContext Items Dictionary.
+- .NET6 introduces [UseHttpLogging](https://github.com/NLog/NLog.Web/wiki/HTTP-Request-Logging) that also supports logging of HTTP Response Body.
 
 ### ASP.NET Core Requirements
 
