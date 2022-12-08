@@ -3,8 +3,9 @@
 # Contents
 - [ASP.NET Core - UseHttpLogging introduced with .NET6](#usehttplogging-introduced-with-net6)
 - [ASP.NET Core - UseW3CLogging introduced with .NET6](#usew3clogging-introduced-with-net6)
-- [ASP.NET Core - Request Logging Middleware introduced with NLog5](#request-logging-middleware-introduced-with-nlog5)
-- [ASP.NET Classic - Request Logging HttpModule introduced with NLog5](#request-logging-httpmodule-introduced-with-nlog5)
+- [ASP.NET Core - Request Logging Middleware introduced with NLog v5](#request-logging-middleware-introduced-with-nlog5)
+- [ASP.NET Classic - Request Logging HttpModule introduced with NLog v5](#request-logging-httpmodule-introduced-with-nlog5)
+- [ASP.NET Core - Response Body Logging Middleware](https://github.com/NLog/NLog.Web/wiki/HTTP-Response-Body-Capture)
 
 ## UseHttpLogging introduced with NET6
 .NET 6 includes a middleware implementation that captures HTTP request context as LogEvent Properties.
