@@ -12,7 +12,7 @@ Welcome to the NLog.Web wiki!
 - [Getting started with ASP.NET Core 3](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-3). See also [Missing the trace/debug logs in ASP.NET Core 3?](https://github.com/NLog/NLog.Web/wiki/Missing-trace%5Cdebug-logs-in-ASP.NET-Core-3%3F)
 - [Supported layout renderers for ASP.NET Core](https://nlog-project.org/config/?tab=layout-renderers&search=package:nlog.web.aspnetcore) 
 - [HTTP-Request-Logging](HTTP-Request-Logging)
-- [NLog configuration with appsettings.json](https://github.com/NLog/NLog.Extensions.Logging/wiki/Home/NLog-configuration-with-appsettings.json)
+- [NLog configuration with appsettings.json](https://github.com/NLog/NLog.Extensions.Logging/wiki/NLog-configuration-with-appsettings.json)
 - [NLog properties with Microsoft Extension Logging](https://github.com/NLog/NLog.Extensions.Logging/wiki/NLog-properties-with-Microsoft-Extension-Logging)
 - [Capture System.Diagnostics.Activity.Current with NLog](https://github.com/NLog/NLog.DiagnosticSource)
 
