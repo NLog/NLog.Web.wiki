@@ -53,6 +53,8 @@ This can be combined with [NLog JsonLayout](https://github.com/NLog/NLog/wiki/Js
 
 Notice the Microsoft HttpLoggingMiddleware outputs both a request-LogEvent and response-LogEvent for each HttpRequest. This can be changed to a single logevent by setting the option [CombineLogs = true](https://learn.microsoft.com/aspnet/core/fundamentals/http-logging/#combinelogs).
 
+Notice the Microsoft HttpLoggingMiddleware will react to all requests (including `.css` + `.js`). These can be filtered away by using [IHttpLoggingInterceptor](https://learn.microsoft.com/aspnet/core/fundamentals/http-logging/#ihttplogginginterceptor)
+
 See also: https://docs.microsoft.com/en-us/aspnet/core/fundamentals/http-logging/?view=aspnetcore-6.0
 
 ## UseW3CLogging introduced with NET6
