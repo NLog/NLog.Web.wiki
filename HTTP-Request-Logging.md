@@ -51,7 +51,7 @@ This can be combined with [NLog JsonLayout](https://github.com/NLog/NLog/wiki/Js
 </nlog>
 ```
 
-Notice the Microsoft HttpLoggingMiddleware outputs both a request-LogEvent and response-LogEvent for each HttpRequest.
+Notice the Microsoft HttpLoggingMiddleware outputs both a request-LogEvent and response-LogEvent for each HttpRequest. This can be changed to a single logevent by setting the option [CombineLogs = true](https://learn.microsoft.com/aspnet/core/fundamentals/http-logging/#combinelogs).
 
 See also: https://docs.microsoft.com/en-us/aspnet/core/fundamentals/http-logging/?view=aspnetcore-6.0
 
