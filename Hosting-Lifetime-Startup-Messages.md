@@ -25,7 +25,7 @@ The hosting application (Visual Studio / IIS / Docker / Azure Container) will ho
 }
 ```
 
-Because ASP.NET Core 3 now uses the MEL-ILogger to write these messages, then it is important to NOT discard the output from the `Microsoft.Hosting.Lifetime`-Logger.
+Because ASP.NET Core 3 now uses the MEL-ILogger to write these messages, then it is important to NOT discard the output from the `Microsoft.Hosting.Lifetime`-Logger (or changing the expected output format).
 
 ## Setup Microsoft Extension Logging Filter
 The Microsoft Extension Logging is by default very chatty even on Info-Level, so many setup filters to only output warnings (or higher severity) from `Microsoft.*`-Loggers. This will also discard the important startup messages from the `Microsoft.Hosting.Lifetime`-Logger.
