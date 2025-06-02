@@ -1,4 +1,6 @@
-Render the posted body, e.g. FORM or Ajax POST 
+> ⚠️ HTTP Logging can potentially log personally identifiable information (PII). Consider the risk and avoid logging sensitive information.
+
+Render the posted body, e.g. FORM or Ajax POST
 
 > Platforms Supported: **All**
 
