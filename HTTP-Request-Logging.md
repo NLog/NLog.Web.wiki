@@ -15,25 +15,21 @@ Use the [LoggingFields](https://learn.microsoft.com/en-us/dotnet/api/microsoft.a
 The logger category-name become `Microsoft.AspNetCore.HttpLogging.HttpLoggingMiddleware`
 
 ```c#
-public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
+builder.Services.AddHttpLogging(logging =>
 {
-    app.UseHttpLogging();
+    // Customize HTTP logging here.
+    logging.LoggingFields = HttpLoggingFields.All;
+    logging.RequestHeaders.Add("My-Request-Header");
+    logging.ResponseHeaders.Add("MyResponseHeader");
+    logging.MediaTypeOptions.AddText("application/javascript");
+    logging.RequestBodyLogLimit = 4096;
+    logging.ResponseBodyLogLimit = 4096;
 
-}
+});
 
-public void ConfigureServices(IServiceCollection services)
-{
-    services.AddHttpLogging(logging =>
-    {
-        // Customize HTTP logging here.
-        logging.LoggingFields = HttpLoggingFields.All;
-        logging.RequestHeaders.Add("My-Request-Header");
-        logging.ResponseHeaders.Add("My-Response-Header");
-        logging.MediaTypeOptions.AddText("application/javascript");
-        logging.RequestBodyLogLimit = 4096;
-        logging.ResponseBodyLogLimit = 4096;
-    });
-}
+var app = builder.Build();
+
+app.UseHttpLogging();
 ```
 
 This can be combined with [NLog JsonLayout](https://github.com/NLog/NLog/wiki/Jsonlayout) to output the HTTP-request/response in structured format:
