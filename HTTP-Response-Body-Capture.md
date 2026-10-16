@@ -102,7 +102,7 @@ namespace NLog.Web
         // According to the articles, this should be used as a static and not as an instance.
         // This will manage a pool of MemoryStream instead of creating a new MemoryStream every response.
         // Otherwise we will end up doing new MemoryStream 1000s of time a minute
-	// This requires the NuGet Package Microsoft.IO.RecyclableMemoryStream
+        // This requires the NuGet Package Microsoft.IO.RecyclableMemoryStream
         private static readonly RecyclableMemoryStreamManager MemoryStreamManager = new RecyclableMemoryStreamManager();
 
         /// <summary>
