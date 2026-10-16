@@ -51,33 +51,26 @@ Notice the Microsoft HttpLoggingMiddleware outputs both a request-LogEvent and r
 Notice the Microsoft HttpLoggingMiddleware will react to all requests (including `.css` + `.js`). These can be filtered away by using [IHttpLoggingInterceptor](https://learn.microsoft.com/aspnet/core/fundamentals/http-logging/#ihttplogginginterceptor)
 
 ## UseW3CLogging introduced with NET6
-.NET 6 includes a middleware implementation that captures HTTP request context and writes to LogFile in W3C Extended Log Format.
+.NET 6 introduces [UseW3CLogging()](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/w3c-logger/?view=aspnetcore-6.0) that register middleware implementation that captures HTTP request context and writes to LogFile in W3C Extended Log Format.
 
 Use the [LoggingFields](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.httplogging.w3cloggingfields?view=aspnetcore-6.0)-property to control how much data to capture in the logging.
 
 ```c#
-public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
+builder.Services.AddW3CLogging(logging =>
 {
-    app.UseW3CLogging();
+   // Log all W3C fields
+   logging.LoggingFields = W3CLoggingFields.All;
+   logging.FileSizeLimit = 5 * 1024 * 1024;
+   logging.RetainedFileCountLimit = 2;
+   logging.FileName = "MyLogFile";
+   logging.LogDirectory = @"C:\logs";
+   logging.FlushInterval = TimeSpan.FromSeconds(2);
+});
 
-}
+var app = builder.Build();
 
-public void ConfigureServices(IServiceCollection services)
-{
-    services.AddW3CLogging(logging =>
-    {
-       // Log all W3C fields
-       logging.LoggingFields = W3CLoggingFields.All;
-       logging.FileSizeLimit = 5 * 1024 * 1024;
-       logging.RetainedFileCountLimit = 2;
-       logging.FileName = "MyLogFile";
-       logging.LogDirectory = @"C:\logs";
-       logging.FlushInterval = TimeSpan.FromSeconds(2);
-    });
-}
+app.UseW3CLogging();
 ```
-
-See also: https://docs.microsoft.com/en-us/aspnet/core/fundamentals/w3c-logger/?view=aspnetcore-6.0
 
 ## Request Logging Middleware introduced with NLog5
 Install NLog.Web.AspNetCore nuget-package and activate the middleware like this (`Startup.cs`):
