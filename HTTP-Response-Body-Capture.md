@@ -90,9 +90,9 @@ namespace NLog.Web
     public class NLogResponseBodyMiddleware
     {
         /// <summary>
-	/// Use {aspnet-item:variable=nlog-aspnet-response-body} in your NLog.config
-	/// </summary>
-	public static readonly string NLogResponseBodyKey = "nlog-aspnet-response-body";
+        /// Use {aspnet-item:variable=nlog-aspnet-response-body} in your NLog.config
+        /// </summary>
+        public static readonly string NLogResponseBodyKey = "nlog-aspnet-response-body";
 
         private readonly RequestDelegate _next;
 
