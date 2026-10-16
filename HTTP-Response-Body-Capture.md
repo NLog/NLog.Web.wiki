@@ -148,13 +148,13 @@ namespace NLog.Web
                     if (_options.ShouldRetain(context))
                     {
                         // This next line enables NLog to log the response
-			var responseBody = await GetString(memoryStream).ConfigureAwait(false);
+                        var responseBody = await GetString(memoryStream).ConfigureAwait(false);
 
                         // Only save the response body if there is one
-			if (!string.IsNullOrEmpty(responseBody))
-			{
-			    context.Items[NLogResponseBodyKey] = responseBody;
-			}
+                        if (!string.IsNullOrEmpty(responseBody))
+                        {
+                           context.Items[NLogResponseBodyKey] = responseBody;
+                        }
                     }
 
                     // Copy the contents of the memory stream back to the true response stream
