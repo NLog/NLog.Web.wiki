@@ -8,7 +8,7 @@
 - [ASP.NET Core - Response Body Logging Middleware](https://github.com/NLog/NLog.Web/wiki/HTTP-Response-Body-Capture)
 
 ## UseHttpLogging introduced with NET6
-.NET 6 includes a middleware implementation that captures HTTP request context as LogEvent Properties.
+.NET 6 introduces [UseHttpLogging()](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/http-logging/?view=aspnetcore-6.0) that registers middleware implementation that captures HTTP request context as LogEvent Properties 
 
 Use the [LoggingFields](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.httplogging.httploggingfields?view=aspnetcore-6.0)-property to control how much data to capture in the logging. Notice `RequestBody` and `ResponseBody` has performance implications, as it requires buffering the entire body.
 
@@ -49,8 +49,6 @@ This can be combined with [NLog JsonLayout](https://github.com/NLog/NLog/wiki/Js
 Notice the Microsoft HttpLoggingMiddleware outputs both a request-LogEvent and response-LogEvent for each HttpRequest. This can be changed to a single logevent by setting the option [CombineLogs = true](https://learn.microsoft.com/aspnet/core/fundamentals/http-logging/#combinelogs).
 
 Notice the Microsoft HttpLoggingMiddleware will react to all requests (including `.css` + `.js`). These can be filtered away by using [IHttpLoggingInterceptor](https://learn.microsoft.com/aspnet/core/fundamentals/http-logging/#ihttplogginginterceptor)
-
-See also: https://docs.microsoft.com/en-us/aspnet/core/fundamentals/http-logging/?view=aspnetcore-6.0
 
 ## UseW3CLogging introduced with NET6
 .NET 6 includes a middleware implementation that captures HTTP request context and writes to LogFile in W3C Extended Log Format.
